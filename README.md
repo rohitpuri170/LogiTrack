@@ -257,7 +257,7 @@ npm run build
 
 ### Shipments Management
 
-![LogiTrack Shipments Management](docs/screenshots/shipments.png)
+![LogiTrack Shipments Management](docs/screenshots/shipment.png)
 
 
 ### Shipment Tracking
