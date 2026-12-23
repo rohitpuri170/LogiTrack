@@ -254,6 +254,11 @@ npm run build
 
 ![LogiTrack Admin Dashboard](docs/screenshots/dashboard.png)
 
+
+### Shipments Management
+
+![LogiTrack Shipments Management](docs/screenshots/shipments.png)
+
 ## Author
 
 **Rohit Puri**
