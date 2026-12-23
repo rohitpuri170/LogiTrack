@@ -264,6 +264,11 @@ npm run build
 
 ![LogiTrack Shipment Tracking](docs/screenshots/tracking.png)
 
+
+### Deliveries Management
+
+![LogiTrack Deliveries Management](docs/screenshots/deliveries.png)
+
 ## Author
 
 **Rohit Puri**
