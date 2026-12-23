@@ -248,14 +248,16 @@ npm run build
 | Delivery Agent workflows | Tested |
 | Role-based access restrictions | Tested |
 
+## Screenshots
+
+### Admin Dashboard
+
+![LogiTrack Admin Dashboard](docs/screenshots/dashboard.png)
+
 ## Author
 
 **Rohit Puri**
 
-Java Full Stack Developer
-
-- GitHub: https://github.com/rohitpuri170/
-- LinkedIn:https://tinyurl.com/yz553d6m
-
+Java Software Engineer
 
 *LogiTrack — A full-stack logistics and shipment tracking platform.*
